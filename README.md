@@ -53,6 +53,8 @@ git clone https://github.com/lwh37/supervisory-analysis-skill.git \
 
 推荐同时在 Agent 的全局路由 Prompt 中加入 [`references/skill_routing.example.md`](references/skill_routing.example.md)。`SKILL.md` 负责语义发现，全局规则负责在关键业务场景下强制优先选择，二者共同降低误路由。
 
+完整的输入规范、查询范围、Session 判断链路、DataId 聚合、Excel 字段及异常处理说明见：[督导分析 Skill 使用说明](docs/%E7%9D%A3%E5%AF%BC%E5%88%86%E6%9E%90%20Skill%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)。
+
 ### 应当触发
 
 - “帮我分析这个信息 ID 为什么漏召”；
