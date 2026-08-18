@@ -1,0 +1,6 @@
+{
+  "demo-scene": {
+    "pass_aliases": ["allowProcess"],
+    "manual_aliases": ["manualReviewProcess"]
+  }
+}

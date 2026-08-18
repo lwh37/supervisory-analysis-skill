@@ -1,0 +1,31 @@
+{
+  "machine_logs": {
+    "demo-scene:demo-data-1": [
+      {
+        "sessionId": "demo-session-1",
+        "dateTime": "2026-08-05 15:30:00",
+        "jobId": "demo-job#standard-review",
+        "strategyHit": [{"fieldText": "demo-strategy#V1#semantic-risk"}],
+        "processHit": [{"fieldText": "manualReviewProcess-send-to-review"}],
+        "exemptProcess": []
+      }
+    ]
+  },
+  "manual_logs": {
+    "demo-scene:demo-data-1": [
+      {
+        "sessionid": "demo-session-1",
+        "checkround": 1,
+        "checktype": "L2",
+        "checkresult": 1,
+        "checkdetails": [{"checkuser": "review-team-a"}],
+        "time": "2026-08-05 15:40:00",
+        "inserttime": "2026-08-05 15:41:00",
+        "label": ["synthetic-risk"]
+      }
+    ]
+  },
+  "strategy_risk_types": {
+    "demo-scene:demo-strategy": "L2"
+  }
+}
